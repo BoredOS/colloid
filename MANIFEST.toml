@@ -1,0 +1,8 @@
+name = "colloid"
+version = "1.0.0"
+description = "Colloid icon pack for BoredOS"
+author = "vinceliuice"
+license = "GPLv3"
+
+[install]
+assets = "/Library/images/icons/colloid"
